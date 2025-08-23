@@ -1,1 +1,1 @@
-# parte-b-lab-1-
+# Laboratorio Análisis estadístico De La Señal
